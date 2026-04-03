@@ -1,0 +1,33 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.hero-section {
+    background: white;
+    padding: 60px 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+    margin-top: 30px;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.table {
+    background-color: white;
+}
